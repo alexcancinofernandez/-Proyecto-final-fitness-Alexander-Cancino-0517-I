@@ -1,0 +1,47 @@
+name: aura_app_eabf1
+description: AURA - Registra tus entrenamientos fácilmente desde un mismo lugar.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  flutter_localizations:
+    sdk: flutter
+  
+  intl: ^0.20.2
+
+  # Firebase - Generación 3
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # UI Components
+  cupertino_icons: ^1.0.6
+  fl_chart: ^0.69.0
+  shimmer: ^3.0.0
+  cached_network_image: ^3.3.0
+  google_fonts: ^6.2.1
+  font_awesome_flutter: ^10.7.0
+  
+  # Utilities
+  image_picker: ^1.1.2
+  path_provider: ^2.1.4
+  uuid: ^4.4.0
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+
+flutter:
+  uses-material-design: true  
